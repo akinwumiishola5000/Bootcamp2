@@ -59,7 +59,7 @@ report that similarity alongside the prediction.
 
 ## What I found
 
-Write your paragraph here, between the triple quotes. Replace this text completely.
+I found .....................
 
 ## Limitations
 
